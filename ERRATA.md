@@ -1,4 +1,4 @@
-# ERRATA / PATCH LOG: The Shattered Lens
+# ERRATA / PATCH LOG: The Astraea Ledger
 
 This document tracks technical contradictions, structural retcons, and mechanical telemetry corrections applied across the repository branches of `netbob/The-Shattered-Lens`. All Act I issues logged here are officially patched within the current version of the manuscript files.
 

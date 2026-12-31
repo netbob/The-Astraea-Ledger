@@ -1,4 +1,4 @@
-# Character Manifest: The Shattered Lens
+# Character Manifest: The Astraea Ledger
 
 This file establishes the immutable lineages, organizational affiliations, and narrative fates for the primary and secondary character arcs across the single-volume tracking schema of `netbob/The-Shattered-Lens`.
 

@@ -1,4 +1,4 @@
-# The Shattered Lens — Outline
+# The Astraea Ledger — Outline
 
 ## Act I: The Logic Loop
 
